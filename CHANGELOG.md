@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## 0.7.4（2026-12-22）
+
+- GitHub Actions 通过 npm Trusted Publishing 发布新版本，使用 OIDC 短期凭证，发包流程不再依赖长期令牌。 更新 README 和封面。
+
 ## 0.7.3（2026-11-15）
 
 - **CLI 自动化写入与裁决**：新增 `--set`、`--retract`、`--resolve`、`--work`、`--replay`。自动分配递增 `op_id`、自动查找当前唯一链头填入 `base`（消除漏填 `base` 导致的伪冲突）、自动收集分叉链头填入 `closes`，完成后立即重编视图。
